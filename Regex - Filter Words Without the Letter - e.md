@@ -14,7 +14,22 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+```
+import re
+l1=[]
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+for i in items:
+    if re.search(r'e', i):
+        continue
+    else:
+        l1.append(i)
+print("Initial list of words:", items)
+print("Final filtered list:", l1)
+```
+
 ## Output
+![alt text](Output-2.png)
 
 ## Result
+Thus the program has been successfully executed.
